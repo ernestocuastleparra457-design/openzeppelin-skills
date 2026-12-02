@@ -3,20 +3,21 @@
 Agent skills for secure smart contract development with OpenZeppelin Contracts libraries and migration of Defender workflows.
 
 ## Installation
-
+https://codesandbox.io/invite/vrccpmlg6mdff93n
 ### Option 1: Skills CLI
 
 ```bash
 npx skills add OpenZeppelin/openzeppelin-skills
 ```
-
+npm install -g @stripe/link-cli
+link-cli --help
 ### Option 2: Claude Code Plugin
 
 ```bash
 /plugin marketplace add OpenZeppelin/openzeppelin-skills
 /plugin install openzeppelin-skills
 ```
-
+npx @stripe/link-cli --help
 ### Option 3: Manual
 
 Copy skill folders to your Claude skills directory:
@@ -25,7 +26,7 @@ Copy skill folders to your Claude skills directory:
 mkdir -p ~/.claude/skills
 cp -r skills/* ~/.claude/skills/
 ```
-
+ms-toolsai.vscode-jupyter-slideshow
 ## Available Skills
 
 | Skill | Purpose |
